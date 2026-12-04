@@ -1,178 +1,114 @@
 [
   {
-    "match_id": "555110",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Paranaense",
-      "logo": "https://crests.football-data.org/1768.png"
-    },
-    "team_b": {
-      "name": "São Paulo",
-      "logo": "https://crests.football-data.org/1776.png"
-    },
-    "score": "1 - 0",
-    "time": "00:30"
-  },
-  {
-    "match_id": "555116",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Palmeiras",
-      "logo": "https://crests.football-data.org/1769.png"
-    },
-    "team_b": {
-      "name": "Coritiba",
-      "logo": "https://crests.football-data.org/4241.png"
-    },
-    "score": "0 - 0",
-    "time": "00:30"
-  },
-  {
-    "match_id": "555112",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Bragantino",
-      "logo": "https://crests.football-data.org/4286.png"
-    },
-    "team_b": {
-      "name": "Fluminense",
-      "logo": "https://crests.football-data.org/1765.png"
-    },
-    "score": "0 - 0",
-    "time": "00:30"
-  },
-  {
-    "match_id": "555118",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Santos",
-      "logo": "https://crests.football-data.org/6685.png"
-    },
-    "team_b": {
-      "name": "Botafogo",
-      "logo": "https://crests.football-data.org/1770.png"
-    },
-    "score": "3 - 0",
-    "time": "00:30"
-  },
-  {
-    "match_id": "555114",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Flamengo",
-      "logo": "https://crests.football-data.org/1783.png"
-    },
-    "team_b": {
-      "name": "Chapecoense",
-      "logo": "https://crests.football-data.org/1772_large.png"
-    },
-    "score": "0 - 0",
-    "time": "00:30"
-  },
-  {
-    "match_id": "555115",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Grêmio",
-      "logo": "https://crests.football-data.org/1767.png"
-    },
-    "team_b": {
-      "name": "Mirassol",
-      "logo": "https://crests.football-data.org/4364.png"
-    },
-    "score": "0 - 0",
-    "time": "00:30"
-  },
-  {
-    "match_id": "555111",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Bahia",
-      "logo": "https://crests.football-data.org/1777.png"
-    },
-    "team_b": {
-      "name": "Mineiro",
-      "logo": "https://crests.football-data.org/1766.png"
-    },
-    "score": "1 - 0",
-    "time": "00:30"
-  },
-  {
-    "match_id": "555117",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Clube do Remo",
-      "logo": "https://crests.football-data.org/4287.png"
-    },
-    "team_b": {
-      "name": "Corinthians",
-      "logo": "https://crests.football-data.org/1779.png"
-    },
-    "score": "0 - 0",
-    "time": "00:30"
-  },
-  {
-    "match_id": "555113",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Cruzeiro",
-      "logo": "https://crests.football-data.org/1771.png"
-    },
-    "team_b": {
-      "name": "Internacional",
-      "logo": "https://crests.football-data.org/6684.png"
-    },
-    "score": "0 - 1",
-    "time": "00:30"
-  },
-  {
-    "match_id": "555119",
-    "tournament": "Campeonato Brasileiro Série A",
-    "date": "2026-12-03",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Vasco da Gama",
-      "logo": "https://crests.football-data.org/1780.png"
-    },
-    "team_b": {
-      "name": "Vitória",
-      "logo": "https://crests.football-data.org/1782.png"
-    },
-    "score": "1 - 0",
-    "time": "00:30"
-  },
-  {
-    "match_id": "560662",
-    "tournament": "Premier League",
-    "date": "2026-12-03",
+    "match_id": "558812",
+    "tournament": "Eredivisie",
+    "date": "2026-12-04",
     "status": "TIMED",
     "team_a": {
-      "name": "Tottenham",
-      "logo": "https://crests.football-data.org/73.png"
+      "name": "Telstar",
+      "logo": "https://crests.football-data.org/1912.png"
     },
     "team_b": {
-      "name": "Fulham",
-      "logo": "https://crests.football-data.org/63.png"
+      "name": "Groningen",
+      "logo": "https://crests.football-data.org/677.png"
+    },
+    "score": "vs",
+    "time": "19:00"
+  },
+  {
+    "match_id": "565882",
+    "tournament": "Bundesliga",
+    "date": "2026-12-04",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Bayern",
+      "logo": "https://crests.football-data.org/5.png"
+    },
+    "team_b": {
+      "name": "SC Paderborn",
+      "logo": "https://crests.football-data.org/29.png"
+    },
+    "score": "vs",
+    "time": "19:30"
+  },
+  {
+    "match_id": "559609",
+    "tournament": "Ligue 1",
+    "date": "2026-12-04",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Toulouse",
+      "logo": "https://crests.football-data.org/511.png"
+    },
+    "team_b": {
+      "name": "PSG",
+      "logo": "https://crests.football-data.org/524.png"
+    },
+    "score": "vs",
+    "time": "19:45"
+  },
+  {
+    "match_id": "558502",
+    "tournament": "Serie A",
+    "date": "2026-12-04",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Bologna",
+      "logo": "https://crests.football-data.org/103.png"
+    },
+    "team_b": {
+      "name": "Roma",
+      "logo": "https://crests.football-data.org/100.png"
+    },
+    "score": "vs",
+    "time": "19:45"
+  },
+  {
+    "match_id": "561979",
+    "tournament": "Championship",
+    "date": "2026-12-04",
+    "status": "SCHEDULED",
+    "team_a": {
+      "name": "Sheffield Utd",
+      "logo": "https://crests.football-data.org/356.png"
+    },
+    "team_b": {
+      "name": "West Ham",
+      "logo": "https://crests.football-data.org/563.png"
     },
     "score": "vs",
     "time": "20:00"
+  },
+  {
+    "match_id": "564770",
+    "tournament": "Primera Division",
+    "date": "2026-12-04",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Alavés",
+      "logo": "https://crests.football-data.org/263.png"
+    },
+    "team_b": {
+      "name": "Espanyol",
+      "logo": "https://crests.football-data.org/80.png"
+    },
+    "score": "vs",
+    "time": "20:00"
+  },
+  {
+    "match_id": "567365",
+    "tournament": "Primeira Liga",
+    "date": "2026-12-04",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Sporting CP",
+      "logo": "https://crests.football-data.org/498.png"
+    },
+    "team_b": {
+      "name": "Marítimo",
+      "logo": "https://crests.football-data.org/5575.png"
+    },
+    "score": "vs",
+    "time": "20:15"
   }
 ]
