@@ -1,25 +1,9 @@
 [
   {
-    "match_id": "561984",
-    "tournament": "Championship",
-    "date": "2026-12-05",
-    "status": "IN_PLAY",
-    "team_a": {
-      "name": "Watford",
-      "logo": "https://crests.football-data.org/346.png"
-    },
-    "team_b": {
-      "name": "Millwall",
-      "logo": "https://crests.football-data.org/384.png"
-    },
-    "score": "0 - 0",
-    "time": "12:30"
-  },
-  {
     "match_id": "560676",
     "tournament": "Premier League",
     "date": "2026-12-05",
-    "status": "IN_PLAY",
+    "status": "TIMED",
     "team_a": {
       "name": "Chelsea",
       "logo": "https://crests.football-data.org/61.png"
@@ -28,14 +12,14 @@
       "name": "Liverpool",
       "logo": "https://crests.football-data.org/64.png"
     },
-    "score": "0 - 0",
+    "score": "vs",
     "time": "12:30"
   },
   {
     "match_id": "561977",
     "tournament": "Championship",
     "date": "2026-12-05",
-    "status": "IN_PLAY",
+    "status": "SCHEDULED",
     "team_a": {
       "name": "Bristol City",
       "logo": "https://crests.football-data.org/387.png"
@@ -44,14 +28,30 @@
       "name": "Swansea",
       "logo": "https://crests.football-data.org/72.png"
     },
-    "score": "0 - 1",
+    "score": "vs",
+    "time": "12:30"
+  },
+  {
+    "match_id": "561984",
+    "tournament": "Championship",
+    "date": "2026-12-05",
+    "status": "SCHEDULED",
+    "team_a": {
+      "name": "Watford",
+      "logo": "https://crests.football-data.org/346.png"
+    },
+    "team_b": {
+      "name": "Millwall",
+      "logo": "https://crests.football-data.org/384.png"
+    },
+    "score": "vs",
     "time": "12:30"
   },
   {
     "match_id": "561988",
     "tournament": "Championship",
     "date": "2026-12-05",
-    "status": "IN_PLAY",
+    "status": "SCHEDULED",
     "team_a": {
       "name": "Middlesbrough",
       "logo": "https://crests.football-data.org/343.png"
@@ -60,14 +60,14 @@
       "name": "Derby County",
       "logo": "https://crests.football-data.org/342.png"
     },
-    "score": "0 - 1",
+    "score": "vs",
     "time": "12:30"
   },
   {
     "match_id": "561983",
     "tournament": "Championship",
     "date": "2026-12-05",
-    "status": "IN_PLAY",
+    "status": "SCHEDULED",
     "team_a": {
       "name": "Bolton",
       "logo": "https://crests.football-data.org/60.png"
@@ -76,7 +76,7 @@
       "name": "Blackburn",
       "logo": "https://crests.football-data.org/59.png"
     },
-    "score": "0 - 0",
+    "score": "vs",
     "time": "12:30"
   },
   {
@@ -144,22 +144,6 @@
     "time": "14:30"
   },
   {
-    "match_id": "565879",
-    "tournament": "Bundesliga",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "RB Leipzig",
-      "logo": "https://crests.football-data.org/721.png"
-    },
-    "team_b": {
-      "name": "Mainz",
-      "logo": "https://crests.football-data.org/15.png"
-    },
-    "score": "vs",
-    "time": "14:30"
-  },
-  {
     "match_id": "565883",
     "tournament": "Bundesliga",
     "date": "2026-12-05",
@@ -187,6 +171,22 @@
     "team_b": {
       "name": "M'gladbach",
       "logo": "https://crests.football-data.org/18.png"
+    },
+    "score": "vs",
+    "time": "14:30"
+  },
+  {
+    "match_id": "565879",
+    "tournament": "Bundesliga",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "RB Leipzig",
+      "logo": "https://crests.football-data.org/721.png"
+    },
+    "team_b": {
+      "name": "Mainz",
+      "logo": "https://crests.football-data.org/15.png"
     },
     "score": "vs",
     "time": "14:30"
@@ -272,38 +272,6 @@
     "time": "15:00"
   },
   {
-    "match_id": "561978",
-    "tournament": "Championship",
-    "date": "2026-12-05",
-    "status": "SCHEDULED",
-    "team_a": {
-      "name": "Cardiff",
-      "logo": "https://crests.football-data.org/715.png"
-    },
-    "team_b": {
-      "name": "Lincoln City",
-      "logo": "https://crests.football-data.org/1126.png"
-    },
-    "score": "vs",
-    "time": "15:00"
-  },
-  {
-    "match_id": "560674",
-    "tournament": "Premier League",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Leeds United",
-      "logo": "https://crests.football-data.org/341.png"
-    },
-    "team_b": {
-      "name": "Ipswich Town",
-      "logo": "https://crests.football-data.org/349.png"
-    },
-    "score": "vs",
-    "time": "15:00"
-  },
-  {
     "match_id": "561985",
     "tournament": "Championship",
     "date": "2026-12-05",
@@ -347,6 +315,38 @@
     "team_b": {
       "name": "Crystal Palace",
       "logo": "https://crests.football-data.org/354.png"
+    },
+    "score": "vs",
+    "time": "15:00"
+  },
+  {
+    "match_id": "561978",
+    "tournament": "Championship",
+    "date": "2026-12-05",
+    "status": "SCHEDULED",
+    "team_a": {
+      "name": "Cardiff",
+      "logo": "https://crests.football-data.org/715.png"
+    },
+    "team_b": {
+      "name": "Lincoln City",
+      "logo": "https://crests.football-data.org/1126.png"
+    },
+    "score": "vs",
+    "time": "15:00"
+  },
+  {
+    "match_id": "560674",
+    "tournament": "Premier League",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Leeds United",
+      "logo": "https://crests.football-data.org/341.png"
+    },
+    "team_b": {
+      "name": "Ipswich Town",
+      "logo": "https://crests.football-data.org/349.png"
     },
     "score": "vs",
     "time": "15:00"
@@ -528,22 +528,6 @@
     "time": "19:00"
   },
   {
-    "match_id": "559605",
-    "tournament": "Ligue 1",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "RC Lens",
-      "logo": "https://crests.football-data.org/546.png"
-    },
-    "team_b": {
-      "name": "Le Havre",
-      "logo": "https://crests.football-data.org/533.png"
-    },
-    "score": "vs",
-    "time": "19:45"
-  },
-  {
     "match_id": "559610",
     "tournament": "Ligue 1",
     "date": "2026-12-05",
@@ -555,6 +539,22 @@
     "team_b": {
       "name": "Lorient",
       "logo": "https://crests.football-data.org/525.png"
+    },
+    "score": "vs",
+    "time": "19:45"
+  },
+  {
+    "match_id": "559605",
+    "tournament": "Ligue 1",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "RC Lens",
+      "logo": "https://crests.football-data.org/546.png"
+    },
+    "team_b": {
+      "name": "Le Havre",
+      "logo": "https://crests.football-data.org/533.png"
     },
     "score": "vs",
     "time": "19:45"
