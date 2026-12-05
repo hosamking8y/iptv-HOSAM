@@ -1,73 +1,9 @@
 [
   {
-    "match_id": "561988",
-    "tournament": "Championship",
-    "date": "2026-12-05",
-    "status": "SCHEDULED",
-    "team_a": {
-      "name": "Middlesbrough",
-      "logo": "https://crests.football-data.org/343.png"
-    },
-    "team_b": {
-      "name": "Derby County",
-      "logo": "https://crests.football-data.org/342.png"
-    },
-    "score": "vs",
-    "time": "12:30"
-  },
-  {
-    "match_id": "561983",
-    "tournament": "Championship",
-    "date": "2026-12-05",
-    "status": "SCHEDULED",
-    "team_a": {
-      "name": "Bolton",
-      "logo": "https://crests.football-data.org/60.png"
-    },
-    "team_b": {
-      "name": "Blackburn",
-      "logo": "https://crests.football-data.org/59.png"
-    },
-    "score": "vs",
-    "time": "12:30"
-  },
-  {
-    "match_id": "560676",
-    "tournament": "Premier League",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Chelsea",
-      "logo": "https://crests.football-data.org/61.png"
-    },
-    "team_b": {
-      "name": "Liverpool",
-      "logo": "https://crests.football-data.org/64.png"
-    },
-    "score": "vs",
-    "time": "12:30"
-  },
-  {
-    "match_id": "561977",
-    "tournament": "Championship",
-    "date": "2026-12-05",
-    "status": "SCHEDULED",
-    "team_a": {
-      "name": "Bristol City",
-      "logo": "https://crests.football-data.org/387.png"
-    },
-    "team_b": {
-      "name": "Swansea",
-      "logo": "https://crests.football-data.org/72.png"
-    },
-    "score": "vs",
-    "time": "12:30"
-  },
-  {
     "match_id": "561984",
     "tournament": "Championship",
     "date": "2026-12-05",
-    "status": "SCHEDULED",
+    "status": "IN_PLAY",
     "team_a": {
       "name": "Watford",
       "logo": "https://crests.football-data.org/346.png"
@@ -76,7 +12,71 @@
       "name": "Millwall",
       "logo": "https://crests.football-data.org/384.png"
     },
-    "score": "vs",
+    "score": "0 - 0",
+    "time": "12:30"
+  },
+  {
+    "match_id": "560676",
+    "tournament": "Premier League",
+    "date": "2026-12-05",
+    "status": "IN_PLAY",
+    "team_a": {
+      "name": "Chelsea",
+      "logo": "https://crests.football-data.org/61.png"
+    },
+    "team_b": {
+      "name": "Liverpool",
+      "logo": "https://crests.football-data.org/64.png"
+    },
+    "score": "0 - 0",
+    "time": "12:30"
+  },
+  {
+    "match_id": "561977",
+    "tournament": "Championship",
+    "date": "2026-12-05",
+    "status": "IN_PLAY",
+    "team_a": {
+      "name": "Bristol City",
+      "logo": "https://crests.football-data.org/387.png"
+    },
+    "team_b": {
+      "name": "Swansea",
+      "logo": "https://crests.football-data.org/72.png"
+    },
+    "score": "0 - 1",
+    "time": "12:30"
+  },
+  {
+    "match_id": "561988",
+    "tournament": "Championship",
+    "date": "2026-12-05",
+    "status": "IN_PLAY",
+    "team_a": {
+      "name": "Middlesbrough",
+      "logo": "https://crests.football-data.org/343.png"
+    },
+    "team_b": {
+      "name": "Derby County",
+      "logo": "https://crests.football-data.org/342.png"
+    },
+    "score": "0 - 1",
+    "time": "12:30"
+  },
+  {
+    "match_id": "561983",
+    "tournament": "Championship",
+    "date": "2026-12-05",
+    "status": "IN_PLAY",
+    "team_a": {
+      "name": "Bolton",
+      "logo": "https://crests.football-data.org/60.png"
+    },
+    "team_b": {
+      "name": "Blackburn",
+      "logo": "https://crests.football-data.org/59.png"
+    },
+    "score": "0 - 0",
     "time": "12:30"
   },
   {
@@ -112,6 +112,54 @@
     "time": "14:00"
   },
   {
+    "match_id": "565881",
+    "tournament": "Bundesliga",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Freiburg",
+      "logo": "https://crests.football-data.org/17.png"
+    },
+    "team_b": {
+      "name": "Hoffenheim",
+      "logo": "https://crests.football-data.org/2.png"
+    },
+    "score": "vs",
+    "time": "14:30"
+  },
+  {
+    "match_id": "565875",
+    "tournament": "Bundesliga",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Union Berlin",
+      "logo": "https://crests.football-data.org/28.png"
+    },
+    "team_b": {
+      "name": "HSV",
+      "logo": "https://crests.football-data.org/7.png"
+    },
+    "score": "vs",
+    "time": "14:30"
+  },
+  {
+    "match_id": "565879",
+    "tournament": "Bundesliga",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "RB Leipzig",
+      "logo": "https://crests.football-data.org/721.png"
+    },
+    "team_b": {
+      "name": "Mainz",
+      "logo": "https://crests.football-data.org/15.png"
+    },
+    "score": "vs",
+    "time": "14:30"
+  },
+  {
     "match_id": "565883",
     "tournament": "Bundesliga",
     "date": "2026-12-05",
@@ -144,129 +192,17 @@
     "time": "14:30"
   },
   {
-    "match_id": "565879",
-    "tournament": "Bundesliga",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "RB Leipzig",
-      "logo": "https://crests.football-data.org/721.png"
-    },
-    "team_b": {
-      "name": "Mainz",
-      "logo": "https://crests.football-data.org/15.png"
-    },
-    "score": "vs",
-    "time": "14:30"
-  },
-  {
-    "match_id": "565875",
-    "tournament": "Bundesliga",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Union Berlin",
-      "logo": "https://crests.football-data.org/28.png"
-    },
-    "team_b": {
-      "name": "HSV",
-      "logo": "https://crests.football-data.org/7.png"
-    },
-    "score": "vs",
-    "time": "14:30"
-  },
-  {
-    "match_id": "565881",
-    "tournament": "Bundesliga",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Freiburg",
-      "logo": "https://crests.football-data.org/17.png"
-    },
-    "team_b": {
-      "name": "Hoffenheim",
-      "logo": "https://crests.football-data.org/2.png"
-    },
-    "score": "vs",
-    "time": "14:30"
-  },
-  {
-    "match_id": "561981",
+    "match_id": "561980",
     "tournament": "Championship",
     "date": "2026-12-05",
     "status": "SCHEDULED",
     "team_a": {
-      "name": "Charlton",
-      "logo": "https://crests.football-data.org/348.png"
+      "name": "Norwich",
+      "logo": "https://crests.football-data.org/68.png"
     },
     "team_b": {
-      "name": "Birmingham",
-      "logo": "https://crests.football-data.org/332.png"
-    },
-    "score": "vs",
-    "time": "15:00"
-  },
-  {
-    "match_id": "560679",
-    "tournament": "Premier League",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Aston Villa",
-      "logo": "https://crests.football-data.org/58.png"
-    },
-    "team_b": {
-      "name": "Crystal Palace",
-      "logo": "https://crests.football-data.org/354.png"
-    },
-    "score": "vs",
-    "time": "15:00"
-  },
-  {
-    "match_id": "561978",
-    "tournament": "Championship",
-    "date": "2026-12-05",
-    "status": "SCHEDULED",
-    "team_a": {
-      "name": "Cardiff",
-      "logo": "https://crests.football-data.org/715.png"
-    },
-    "team_b": {
-      "name": "Lincoln City",
-      "logo": "https://crests.football-data.org/1126.png"
-    },
-    "score": "vs",
-    "time": "15:00"
-  },
-  {
-    "match_id": "560674",
-    "tournament": "Premier League",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Leeds United",
-      "logo": "https://crests.football-data.org/341.png"
-    },
-    "team_b": {
-      "name": "Ipswich Town",
-      "logo": "https://crests.football-data.org/349.png"
-    },
-    "score": "vs",
-    "time": "15:00"
-  },
-  {
-    "match_id": "561985",
-    "tournament": "Championship",
-    "date": "2026-12-05",
-    "status": "SCHEDULED",
-    "team_a": {
-      "name": "Portsmouth",
-      "logo": "https://crests.football-data.org/325.png"
-    },
-    "team_b": {
-      "name": "West Brom",
-      "logo": "https://crests.football-data.org/74.png"
+      "name": "Wrexham",
+      "logo": "https://crests.football-data.org/404.png"
     },
     "score": "vs",
     "time": "15:00"
@@ -336,17 +272,81 @@
     "time": "15:00"
   },
   {
-    "match_id": "561980",
+    "match_id": "561978",
     "tournament": "Championship",
     "date": "2026-12-05",
     "status": "SCHEDULED",
     "team_a": {
-      "name": "Norwich",
-      "logo": "https://crests.football-data.org/68.png"
+      "name": "Cardiff",
+      "logo": "https://crests.football-data.org/715.png"
     },
     "team_b": {
-      "name": "Wrexham",
-      "logo": "https://crests.football-data.org/404.png"
+      "name": "Lincoln City",
+      "logo": "https://crests.football-data.org/1126.png"
+    },
+    "score": "vs",
+    "time": "15:00"
+  },
+  {
+    "match_id": "560674",
+    "tournament": "Premier League",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Leeds United",
+      "logo": "https://crests.football-data.org/341.png"
+    },
+    "team_b": {
+      "name": "Ipswich Town",
+      "logo": "https://crests.football-data.org/349.png"
+    },
+    "score": "vs",
+    "time": "15:00"
+  },
+  {
+    "match_id": "561985",
+    "tournament": "Championship",
+    "date": "2026-12-05",
+    "status": "SCHEDULED",
+    "team_a": {
+      "name": "Portsmouth",
+      "logo": "https://crests.football-data.org/325.png"
+    },
+    "team_b": {
+      "name": "West Brom",
+      "logo": "https://crests.football-data.org/74.png"
+    },
+    "score": "vs",
+    "time": "15:00"
+  },
+  {
+    "match_id": "561981",
+    "tournament": "Championship",
+    "date": "2026-12-05",
+    "status": "SCHEDULED",
+    "team_a": {
+      "name": "Charlton",
+      "logo": "https://crests.football-data.org/348.png"
+    },
+    "team_b": {
+      "name": "Birmingham",
+      "logo": "https://crests.football-data.org/332.png"
+    },
+    "score": "vs",
+    "time": "15:00"
+  },
+  {
+    "match_id": "560679",
+    "tournament": "Premier League",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Aston Villa",
+      "logo": "https://crests.football-data.org/58.png"
+    },
+    "team_b": {
+      "name": "Crystal Palace",
+      "logo": "https://crests.football-data.org/354.png"
     },
     "score": "vs",
     "time": "15:00"
@@ -368,22 +368,6 @@
     "time": "15:15"
   },
   {
-    "match_id": "567369",
-    "tournament": "Primeira Liga",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "CD Nacional",
-      "logo": "https://crests.football-data.org/5529.png"
-    },
-    "team_b": {
-      "name": "SL Benfica",
-      "logo": "https://crests.football-data.org/1903.png"
-    },
-    "score": "vs",
-    "time": "15:30"
-  },
-  {
     "match_id": "558816",
     "tournament": "Eredivisie",
     "date": "2026-12-05",
@@ -395,6 +379,22 @@
     "team_b": {
       "name": "Feyenoord",
       "logo": "https://crests.football-data.org/675.png"
+    },
+    "score": "vs",
+    "time": "15:30"
+  },
+  {
+    "match_id": "567369",
+    "tournament": "Primeira Liga",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "CD Nacional",
+      "logo": "https://crests.football-data.org/5529.png"
+    },
+    "team_b": {
+      "name": "SL Benfica",
+      "logo": "https://crests.football-data.org/1903.png"
     },
     "score": "vs",
     "time": "15:30"
@@ -432,17 +432,17 @@
     "time": "17:00"
   },
   {
-    "match_id": "564776",
-    "tournament": "Primera Division",
+    "match_id": "560680",
+    "tournament": "Premier League",
     "date": "2026-12-05",
     "status": "TIMED",
     "team_a": {
-      "name": "Villarreal",
-      "logo": "https://crests.football-data.org/94.png"
+      "name": "Nottingham",
+      "logo": "https://crests.football-data.org/351.png"
     },
     "team_b": {
-      "name": "Real Sociedad",
-      "logo": "https://crests.football-data.org/92.png"
+      "name": "Brighton Hove",
+      "logo": "https://crests.football-data.org/397.png"
     },
     "score": "vs",
     "time": "17:30"
@@ -464,17 +464,17 @@
     "time": "17:30"
   },
   {
-    "match_id": "560680",
-    "tournament": "Premier League",
+    "match_id": "564776",
+    "tournament": "Primera Division",
     "date": "2026-12-05",
     "status": "TIMED",
     "team_a": {
-      "name": "Nottingham",
-      "logo": "https://crests.football-data.org/351.png"
+      "name": "Villarreal",
+      "logo": "https://crests.football-data.org/94.png"
     },
     "team_b": {
-      "name": "Brighton Hove",
-      "logo": "https://crests.football-data.org/397.png"
+      "name": "Real Sociedad",
+      "logo": "https://crests.football-data.org/92.png"
     },
     "score": "vs",
     "time": "17:30"
@@ -528,6 +528,38 @@
     "time": "19:00"
   },
   {
+    "match_id": "559605",
+    "tournament": "Ligue 1",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "RC Lens",
+      "logo": "https://crests.football-data.org/546.png"
+    },
+    "team_b": {
+      "name": "Le Havre",
+      "logo": "https://crests.football-data.org/533.png"
+    },
+    "score": "vs",
+    "time": "19:45"
+  },
+  {
+    "match_id": "559610",
+    "tournament": "Ligue 1",
+    "date": "2026-12-05",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Strasbourg",
+      "logo": "https://crests.football-data.org/576.png"
+    },
+    "team_b": {
+      "name": "Lorient",
+      "logo": "https://crests.football-data.org/525.png"
+    },
+    "score": "vs",
+    "time": "19:45"
+  },
+  {
     "match_id": "559611",
     "tournament": "Ligue 1",
     "date": "2026-12-05",
@@ -576,49 +608,17 @@
     "time": "19:45"
   },
   {
-    "match_id": "559610",
-    "tournament": "Ligue 1",
+    "match_id": "564773",
+    "tournament": "Primera Division",
     "date": "2026-12-05",
     "status": "TIMED",
     "team_a": {
-      "name": "Strasbourg",
-      "logo": "https://crests.football-data.org/576.png"
+      "name": "Barça",
+      "logo": "https://crests.football-data.org/81.png"
     },
     "team_b": {
-      "name": "Lorient",
-      "logo": "https://crests.football-data.org/525.png"
-    },
-    "score": "vs",
-    "time": "19:45"
-  },
-  {
-    "match_id": "559605",
-    "tournament": "Ligue 1",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "RC Lens",
-      "logo": "https://crests.football-data.org/546.png"
-    },
-    "team_b": {
-      "name": "Le Havre",
-      "logo": "https://crests.football-data.org/533.png"
-    },
-    "score": "vs",
-    "time": "19:45"
-  },
-  {
-    "match_id": "560677",
-    "tournament": "Premier League",
-    "date": "2026-12-05",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Brentford",
-      "logo": "https://crests.football-data.org/402.png"
-    },
-    "team_b": {
-      "name": "Man City",
-      "logo": "https://crests.football-data.org/65.png"
+      "name": "Celta",
+      "logo": "https://crests.football-data.org/558.png"
     },
     "score": "vs",
     "time": "20:00"
@@ -640,17 +640,17 @@
     "time": "20:00"
   },
   {
-    "match_id": "564773",
-    "tournament": "Primera Division",
+    "match_id": "560677",
+    "tournament": "Premier League",
     "date": "2026-12-05",
     "status": "TIMED",
     "team_a": {
-      "name": "Barça",
-      "logo": "https://crests.football-data.org/81.png"
+      "name": "Brentford",
+      "logo": "https://crests.football-data.org/402.png"
     },
     "team_b": {
-      "name": "Celta",
-      "logo": "https://crests.football-data.org/558.png"
+      "name": "Man City",
+      "logo": "https://crests.football-data.org/65.png"
     },
     "score": "vs",
     "time": "20:00"
