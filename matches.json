@@ -192,22 +192,6 @@
     "time": "15:15"
   },
   {
-    "match_id": "567371",
-    "tournament": "Primeira Liga",
-    "date": "2026-12-06",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Rio Ave",
-      "logo": "https://crests.football-data.org/496.png"
-    },
-    "team_b": {
-      "name": "Casa Pia",
-      "logo": "https://crests.football-data.org/6618.png"
-    },
-    "score": "vs",
-    "time": "15:30"
-  },
-  {
     "match_id": "567366",
     "tournament": "Primeira Liga",
     "date": "2026-12-06",
@@ -219,6 +203,22 @@
     "team_b": {
       "name": "Gil Vicente",
       "logo": "https://crests.football-data.org/5533.png"
+    },
+    "score": "vs",
+    "time": "15:30"
+  },
+  {
+    "match_id": "567371",
+    "tournament": "Primeira Liga",
+    "date": "2026-12-06",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Rio Ave",
+      "logo": "https://crests.football-data.org/496.png"
+    },
+    "team_b": {
+      "name": "Casa Pia",
+      "logo": "https://crests.football-data.org/6618.png"
     },
     "score": "vs",
     "time": "15:30"
