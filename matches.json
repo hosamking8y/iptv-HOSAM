@@ -19,7 +19,7 @@
     "match_id": "558794",
     "tournament": "Eredivisie",
     "date": "2026-12-18",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "team_a": {
       "name": "Telstar",
       "logo": "https://crests.football-data.org/1912.png"
@@ -35,7 +35,7 @@
     "match_id": "565894",
     "tournament": "Bundesliga",
     "date": "2026-12-18",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "team_a": {
       "name": "Bayern",
       "logo": "https://crests.football-data.org/5.png"
@@ -44,14 +44,14 @@
       "name": "Bremen",
       "logo": "https://crests.football-data.org/12.png"
     },
-    "score": "1 - 0",
+    "score": "2 - 0",
     "time": "19:30"
   },
   {
     "match_id": "558486",
     "tournament": "Serie A",
     "date": "2026-12-18",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "team_a": {
       "name": "Lecce",
       "logo": "https://crests.football-data.org/5890.png"
@@ -60,14 +60,14 @@
       "name": "Inter",
       "logo": "https://crests.football-data.org/108.png"
     },
-    "score": "0 - 3",
+    "score": "1 - 5",
     "time": "19:45"
   },
   {
     "match_id": "562021",
     "tournament": "Championship",
     "date": "2026-12-18",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "team_a": {
       "name": "West Brom",
       "logo": "https://crests.football-data.org/74.png"
@@ -76,7 +76,7 @@
       "name": "Sheffield Utd",
       "logo": "https://crests.football-data.org/356.png"
     },
-    "score": "1 - 0",
+    "score": "2 - 0",
     "time": "20:00"
   }
 ]
