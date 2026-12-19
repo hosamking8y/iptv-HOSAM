@@ -32,22 +32,6 @@
     "time": "12:30"
   },
   {
-    "match_id": "562014",
-    "tournament": "Championship",
-    "date": "2026-12-19",
-    "status": "SCHEDULED",
-    "team_a": {
-      "name": "Bristol City",
-      "logo": "https://crests.football-data.org/387.png"
-    },
-    "team_b": {
-      "name": "Cardiff",
-      "logo": "https://crests.football-data.org/715.png"
-    },
-    "score": "vs",
-    "time": "12:30"
-  },
-  {
     "match_id": "560695",
     "tournament": "Premier League",
     "date": "2026-12-19",
@@ -91,6 +75,22 @@
     "team_b": {
       "name": "Preston NE",
       "logo": "https://crests.football-data.org/1081.png"
+    },
+    "score": "vs",
+    "time": "12:30"
+  },
+  {
+    "match_id": "562014",
+    "tournament": "Championship",
+    "date": "2026-12-19",
+    "status": "SCHEDULED",
+    "team_a": {
+      "name": "Bristol City",
+      "logo": "https://crests.football-data.org/387.png"
+    },
+    "team_b": {
+      "name": "Cardiff",
+      "logo": "https://crests.football-data.org/715.png"
     },
     "score": "vs",
     "time": "12:30"
