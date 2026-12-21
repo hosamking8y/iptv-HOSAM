@@ -1,402 +1,66 @@
 [
   {
-    "match_id": "558798",
-    "tournament": "Eredivisie",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "NEC",
-      "logo": "https://crests.football-data.org/1915.png"
-    },
-    "team_b": {
-      "name": "Den Haag",
-      "logo": "https://crests.football-data.org/680.png"
-    },
-    "score": "3 - 0",
-    "time": "11:15"
-  },
-  {
-    "match_id": "558484",
-    "tournament": "Serie A",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Fiorentina",
-      "logo": "https://crests.football-data.org/99.png"
-    },
-    "team_b": {
-      "name": "Bologna",
-      "logo": "https://crests.football-data.org/103.png"
-    },
-    "score": "1 - 3",
-    "time": "11:30"
-  },
-  {
-    "match_id": "564795",
-    "tournament": "Primera Division",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Rayo Vallecano",
-      "logo": "https://crests.football-data.org/87.png"
-    },
-    "team_b": {
-      "name": "Málaga",
-      "logo": "https://crests.football-data.org/84.png"
-    },
-    "score": "3 - 2",
-    "time": "13:00"
-  },
-  {
-    "match_id": "558797",
-    "tournament": "Eredivisie",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Feyenoord",
-      "logo": "https://crests.football-data.org/675.png"
-    },
-    "team_b": {
-      "name": "Twente",
-      "logo": "https://crests.football-data.org/666.png"
-    },
-    "score": "1 - 4",
-    "time": "13:30"
-  },
-  {
-    "match_id": "558792",
-    "tournament": "Eredivisie",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Cambuur",
-      "logo": "https://crests.football-data.org/1909.png"
-    },
-    "team_b": {
-      "name": "Groningen",
-      "logo": "https://crests.football-data.org/677.png"
-    },
-    "score": "1 - 2",
-    "time": "13:30"
-  },
-  {
-    "match_id": "560694",
-    "tournament": "Premier League",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Nottingham",
-      "logo": "https://crests.football-data.org/351.png"
-    },
-    "team_b": {
-      "name": "Everton",
-      "logo": "https://crests.football-data.org/62.png"
-    },
-    "score": "2 - 1",
-    "time": "14:00"
-  },
-  {
-    "match_id": "558488",
-    "tournament": "Serie A",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Venezia FC",
-      "logo": "https://crests.football-data.org/454.png"
-    },
-    "team_b": {
-      "name": "Monza",
-      "logo": "https://crests.football-data.org/5911.png"
-    },
-    "score": "1 - 2",
-    "time": "14:00"
-  },
-  {
-    "match_id": "560697",
-    "tournament": "Premier League",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Sunderland",
-      "logo": "https://crests.football-data.org/71.png"
-    },
-    "team_b": {
-      "name": "Crystal Palace",
-      "logo": "https://crests.football-data.org/354.png"
-    },
-    "score": "2 - 2",
-    "time": "14:00"
-  },
-  {
-    "match_id": "558487",
-    "tournament": "Serie A",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Torino",
-      "logo": "https://crests.football-data.org/586.png"
-    },
-    "team_b": {
-      "name": "Cagliari",
-      "logo": "https://crests.football-data.org/104.png"
-    },
-    "score": "1 - 0",
-    "time": "14:00"
-  },
-  {
-    "match_id": "560693",
-    "tournament": "Premier League",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Brighton Hove",
-      "logo": "https://crests.football-data.org/397.png"
-    },
-    "team_b": {
-      "name": "Ipswich Town",
-      "logo": "https://crests.football-data.org/349.png"
-    },
-    "score": "4 - 0",
-    "time": "14:00"
-  },
-  {
-    "match_id": "565897",
-    "tournament": "Bundesliga",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Freiburg",
-      "logo": "https://crests.football-data.org/17.png"
-    },
-    "team_b": {
-      "name": "Stuttgart",
-      "logo": "https://crests.football-data.org/10.png"
-    },
-    "score": "2 - 1",
-    "time": "14:30"
-  },
-  {
-    "match_id": "564794",
-    "tournament": "Primera Division",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Celta",
-      "logo": "https://crests.football-data.org/558.png"
-    },
-    "team_b": {
-      "name": "Atleti",
-      "logo": "https://crests.football-data.org/78.png"
-    },
-    "score": "0 - 2",
-    "time": "15:15"
-  },
-  {
-    "match_id": "567390",
+    "match_id": "567383",
     "tournament": "Primeira Liga",
-    "date": "2026-12-20",
-    "status": "FINISHED",
+    "date": "2026-12-21",
+    "status": "TIMED",
     "team_a": {
-      "name": "CD Nacional",
-      "logo": "https://crests.football-data.org/5529.png"
+      "name": "Rio Ave",
+      "logo": "https://crests.football-data.org/496.png"
     },
     "team_b": {
-      "name": "Moreirense",
-      "logo": "https://crests.football-data.org/583.png"
+      "name": "SL Benfica",
+      "logo": "https://crests.football-data.org/1903.png"
     },
-    "score": "1 - 1",
-    "time": "15:30"
+    "score": "vs",
+    "time": "18:45"
   },
   {
-    "match_id": "558796",
-    "tournament": "Eredivisie",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Go Ahead",
-      "logo": "https://crests.football-data.org/718.png"
-    },
-    "team_b": {
-      "name": "Ajax",
-      "logo": "https://crests.football-data.org/678.png"
-    },
-    "score": "0 - 0",
-    "time": "15:45"
-  },
-  {
-    "match_id": "565900",
-    "tournament": "Bundesliga",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Union Berlin",
-      "logo": "https://crests.football-data.org/28.png"
-    },
-    "team_b": {
-      "name": "Hoffenheim",
-      "logo": "https://crests.football-data.org/2.png"
-    },
-    "score": "1 - 5",
-    "time": "16:30"
-  },
-  {
-    "match_id": "560699",
-    "tournament": "Premier League",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Arsenal",
-      "logo": "https://crests.football-data.org/57.png"
-    },
-    "team_b": {
-      "name": "Man United",
-      "logo": "https://crests.football-data.org/66.png"
-    },
-    "score": "3 - 2",
-    "time": "16:30"
-  },
-  {
-    "match_id": "558485",
-    "tournament": "Serie A",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Genoa",
-      "logo": "https://crests.football-data.org/107.png"
-    },
-    "team_b": {
-      "name": "Udinese",
-      "logo": "https://crests.football-data.org/115.png"
-    },
-    "score": "0 - 2",
-    "time": "17:00"
-  },
-  {
-    "match_id": "564789",
+    "match_id": "564788",
     "tournament": "Primera Division",
-    "date": "2026-12-20",
-    "status": "FINISHED",
+    "date": "2026-12-21",
+    "status": "TIMED",
     "team_a": {
-      "name": "Getafe",
-      "logo": "https://crests.football-data.org/82.png"
+      "name": "Athletic",
+      "logo": "https://crests.football-data.org/77.png"
     },
     "team_b": {
-      "name": "Levante",
-      "logo": "https://crests.football-data.org/88.png"
+      "name": "Real Betis",
+      "logo": "https://crests.football-data.org/90.png"
     },
-    "score": "1 - 0",
-    "time": "17:30"
-  },
-  {
-    "match_id": "564790",
-    "tournament": "Primera Division",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Alavés",
-      "logo": "https://crests.football-data.org/263.png"
-    },
-    "team_b": {
-      "name": "Elche",
-      "logo": "https://crests.football-data.org/285.png"
-    },
-    "score": "2 - 0",
-    "time": "17:30"
-  },
-  {
-    "match_id": "567386",
-    "tournament": "Primeira Liga",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Amadora",
-      "logo": "https://crests.football-data.org/9136.png"
-    },
-    "team_b": {
-      "name": "Marítimo",
-      "logo": "https://crests.football-data.org/5575.png"
-    },
-    "score": "1 - 1",
-    "time": "18:00"
-  },
-  {
-    "match_id": "565893",
-    "tournament": "Bundesliga",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Schalke",
-      "logo": "https://crests.football-data.org/6.png"
-    },
-    "team_b": {
-      "name": "M'gladbach",
-      "logo": "https://crests.football-data.org/18.png"
-    },
-    "score": "2 - 1",
-    "time": "18:30"
-  },
-  {
-    "match_id": "558795",
-    "tournament": "Eredivisie",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "PSV",
-      "logo": "https://crests.football-data.org/674.png"
-    },
-    "team_b": {
-      "name": "Zwolle",
-      "logo": "https://crests.football-data.org/684.png"
-    },
-    "score": "1 - 0",
-    "time": "19:00"
-  },
-  {
-    "match_id": "558483",
-    "tournament": "Serie A",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Atalanta",
-      "logo": "https://crests.football-data.org/102.png"
-    },
-    "team_b": {
-      "name": "Napoli",
-      "logo": "https://crests.football-data.org/113.png"
-    },
-    "score": "2 - 2",
-    "time": "19:45"
-  },
-  {
-    "match_id": "564796",
-    "tournament": "Primera Division",
-    "date": "2026-12-20",
-    "status": "FINISHED",
-    "team_a": {
-      "name": "Deportivo",
-      "logo": "https://crests.football-data.org/560.png"
-    },
-    "team_b": {
-      "name": "Real Madrid",
-      "logo": "https://crests.football-data.org/86.png"
-    },
-    "score": "0 - 3",
+    "score": "vs",
     "time": "20:00"
   },
   {
-    "match_id": "567389",
-    "tournament": "Primeira Liga",
-    "date": "2026-12-20",
-    "status": "FINISHED",
+    "match_id": "560701",
+    "tournament": "Premier League",
+    "date": "2026-12-21",
+    "status": "TIMED",
     "team_a": {
-      "name": "Santa Clara",
-      "logo": "https://crests.football-data.org/5530.png"
+      "name": "Chelsea",
+      "logo": "https://crests.football-data.org/61.png"
     },
     "team_b": {
-      "name": "Vitória SC",
-      "logo": "https://crests.football-data.org/5543.png"
+      "name": "Aston Villa",
+      "logo": "https://crests.football-data.org/58.png"
     },
-    "score": "1 - 1",
-    "time": "20:30"
+    "score": "vs",
+    "time": "20:00"
+  },
+  {
+    "match_id": "567387",
+    "tournament": "Primeira Liga",
+    "date": "2026-12-21",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Famalicão",
+      "logo": "https://crests.football-data.org/5531.png"
+    },
+    "team_b": {
+      "name": "Porto",
+      "logo": "https://crests.football-data.org/503.png"
+    },
+    "score": "vs",
+    "time": "20:45"
   }
 ]
