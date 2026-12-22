@@ -3,7 +3,7 @@
     "match_id": "567384",
     "tournament": "Primeira Liga",
     "date": "2026-12-22",
-    "status": "TIMED",
+    "status": "FINISHED",
     "team_a": {
       "name": "Braga",
       "logo": "https://crests.football-data.org/5613.png"
@@ -12,14 +12,14 @@
       "name": "Acad. Viseu",
       "logo": "https://crests.football-data.org/5527.png"
     },
-    "score": "vs",
+    "score": "3 - 2",
     "time": "18:45"
   },
   {
     "match_id": "567385",
     "tournament": "Primeira Liga",
     "date": "2026-12-22",
-    "status": "TIMED",
+    "status": "FINISHED",
     "team_a": {
       "name": "Sporting CP",
       "logo": "https://crests.football-data.org/498.png"
@@ -28,7 +28,7 @@
       "name": "Estoril Praia",
       "logo": "https://crests.football-data.org/582.png"
     },
-    "score": "vs",
+    "score": "3 - 1",
     "time": "20:45"
   }
 ]
