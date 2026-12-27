@@ -51,7 +51,7 @@
     "match_id": "560704",
     "tournament": "Premier League",
     "date": "2026-12-27",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "team_a": {
       "name": "Crystal Palace",
       "logo": "https://crests.football-data.org/354.png"
@@ -60,7 +60,7 @@
       "name": "Arsenal",
       "logo": "https://crests.football-data.org/57.png"
     },
-    "score": "0 - 0",
+    "score": "1 - 1",
     "time": "19:00"
   }
 ]
