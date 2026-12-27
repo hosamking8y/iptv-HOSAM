@@ -3,7 +3,7 @@
     "match_id": "560706",
     "tournament": "Premier League",
     "date": "2026-12-27",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "team_a": {
       "name": "Coventry City",
       "logo": "https://crests.football-data.org/1076.png"
@@ -12,14 +12,14 @@
       "name": "Chelsea",
       "logo": "https://crests.football-data.org/61.png"
     },
-    "score": "0 - 1",
+    "score": "1 - 3",
     "time": "14:00"
   },
   {
     "match_id": "567395",
     "tournament": "Primeira Liga",
     "date": "2026-12-27",
-    "status": "TIMED",
+    "status": "FINISHED",
     "team_a": {
       "name": "Santa Clara",
       "logo": "https://crests.football-data.org/5530.png"
@@ -28,14 +28,14 @@
       "name": "Amadora",
       "logo": "https://crests.football-data.org/9136.png"
     },
-    "score": "vs",
+    "score": "4 - 0",
     "time": "15:30"
   },
   {
     "match_id": "560703",
     "tournament": "Premier League",
     "date": "2026-12-27",
-    "status": "TIMED",
+    "status": "FINISHED",
     "team_a": {
       "name": "Man United",
       "logo": "https://crests.football-data.org/66.png"
@@ -44,14 +44,14 @@
       "name": "Nottingham",
       "logo": "https://crests.football-data.org/351.png"
     },
-    "score": "vs",
+    "score": "2 - 0",
     "time": "16:30"
   },
   {
     "match_id": "560704",
     "tournament": "Premier League",
     "date": "2026-12-27",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "team_a": {
       "name": "Crystal Palace",
       "logo": "https://crests.football-data.org/354.png"
@@ -60,7 +60,7 @@
       "name": "Arsenal",
       "logo": "https://crests.football-data.org/57.png"
     },
-    "score": "vs",
+    "score": "0 - 0",
     "time": "19:00"
   }
 ]
