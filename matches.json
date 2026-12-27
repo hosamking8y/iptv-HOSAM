@@ -3,7 +3,7 @@
     "match_id": "560706",
     "tournament": "Premier League",
     "date": "2026-12-27",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "team_a": {
       "name": "Coventry City",
       "logo": "https://crests.football-data.org/1076.png"
@@ -12,7 +12,7 @@
       "name": "Chelsea",
       "logo": "https://crests.football-data.org/61.png"
     },
-    "score": "vs",
+    "score": "0 - 1",
     "time": "14:00"
   },
   {
