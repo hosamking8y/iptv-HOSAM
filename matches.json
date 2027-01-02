@@ -3,7 +3,7 @@
     "match_id": "558473",
     "tournament": "Serie A",
     "date": "2027-01-02",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "team_a": {
       "name": "Cagliari",
       "logo": "https://crests.football-data.org/104.png"
@@ -12,14 +12,14 @@
       "name": "Genoa",
       "logo": "https://crests.football-data.org/107.png"
     },
-    "score": "vs",
+    "score": "2 - 1",
     "time": "11:30"
   },
   {
     "match_id": "560730",
     "tournament": "Premier League",
     "date": "2027-01-02",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "team_a": {
       "name": "Brighton Hove",
       "logo": "https://crests.football-data.org/397.png"
@@ -28,7 +28,7 @@
       "name": "Man United",
       "logo": "https://crests.football-data.org/66.png"
     },
-    "score": "vs",
+    "score": "1 - 0",
     "time": "12:30"
   },
   {
@@ -80,6 +80,38 @@
     "time": "14:00"
   },
   {
+    "match_id": "560727",
+    "tournament": "Premier League",
+    "date": "2027-01-02",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Liverpool",
+      "logo": "https://crests.football-data.org/64.png"
+    },
+    "team_b": {
+      "name": "Coventry City",
+      "logo": "https://crests.football-data.org/1076.png"
+    },
+    "score": "vs",
+    "time": "15:00"
+  },
+  {
+    "match_id": "560725",
+    "tournament": "Premier League",
+    "date": "2027-01-02",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Arsenal",
+      "logo": "https://crests.football-data.org/57.png"
+    },
+    "team_b": {
+      "name": "Ipswich Town",
+      "logo": "https://crests.football-data.org/349.png"
+    },
+    "score": "vs",
+    "time": "15:00"
+  },
+  {
     "match_id": "560726",
     "tournament": "Premier League",
     "date": "2027-01-02",
@@ -123,38 +155,6 @@
     "team_b": {
       "name": "Crystal Palace",
       "logo": "https://crests.football-data.org/354.png"
-    },
-    "score": "vs",
-    "time": "15:00"
-  },
-  {
-    "match_id": "560727",
-    "tournament": "Premier League",
-    "date": "2027-01-02",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Liverpool",
-      "logo": "https://crests.football-data.org/64.png"
-    },
-    "team_b": {
-      "name": "Coventry City",
-      "logo": "https://crests.football-data.org/1076.png"
-    },
-    "score": "vs",
-    "time": "15:00"
-  },
-  {
-    "match_id": "560725",
-    "tournament": "Premier League",
-    "date": "2027-01-02",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Arsenal",
-      "logo": "https://crests.football-data.org/57.png"
-    },
-    "team_b": {
-      "name": "Ipswich Town",
-      "logo": "https://crests.football-data.org/349.png"
     },
     "score": "vs",
     "time": "15:00"
@@ -208,22 +208,6 @@
     "time": "17:00"
   },
   {
-    "match_id": "564799",
-    "tournament": "Primera Division",
-    "date": "2027-01-02",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Real Sociedad",
-      "logo": "https://crests.football-data.org/92.png"
-    },
-    "team_b": {
-      "name": "Osasuna",
-      "logo": "https://crests.football-data.org/79.png"
-    },
-    "score": "vs",
-    "time": "17:30"
-  },
-  {
     "match_id": "560722",
     "tournament": "Premier League",
     "date": "2027-01-02",
@@ -235,6 +219,22 @@
     "team_b": {
       "name": "Aston Villa",
       "logo": "https://crests.football-data.org/58.png"
+    },
+    "score": "vs",
+    "time": "17:30"
+  },
+  {
+    "match_id": "564799",
+    "tournament": "Primera Division",
+    "date": "2027-01-02",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Real Sociedad",
+      "logo": "https://crests.football-data.org/92.png"
+    },
+    "team_b": {
+      "name": "Osasuna",
+      "logo": "https://crests.football-data.org/79.png"
     },
     "score": "vs",
     "time": "17:30"
@@ -254,54 +254,6 @@
     },
     "score": "vs",
     "time": "19:45"
-  },
-  {
-    "match_id": "559589",
-    "tournament": "Ligue 1",
-    "date": "2027-01-02",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Toulouse",
-      "logo": "https://crests.football-data.org/511.png"
-    },
-    "team_b": {
-      "name": "Angers SCO",
-      "logo": "https://crests.football-data.org/532.png"
-    },
-    "score": "vs",
-    "time": "20:00"
-  },
-  {
-    "match_id": "564805",
-    "tournament": "Primera Division",
-    "date": "2027-01-02",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Espanyol",
-      "logo": "https://crests.football-data.org/80.png"
-    },
-    "team_b": {
-      "name": "Barça",
-      "logo": "https://crests.football-data.org/81.png"
-    },
-    "score": "vs",
-    "time": "20:00"
-  },
-  {
-    "match_id": "559592",
-    "tournament": "Ligue 1",
-    "date": "2027-01-02",
-    "status": "TIMED",
-    "team_a": {
-      "name": "Lorient",
-      "logo": "https://crests.football-data.org/525.png"
-    },
-    "team_b": {
-      "name": "Auxerre",
-      "logo": "https://crests.football-data.org/519.png"
-    },
-    "score": "vs",
-    "time": "20:00"
   },
   {
     "match_id": "559588",
@@ -331,6 +283,54 @@
     "team_b": {
       "name": "Nice",
       "logo": "https://crests.football-data.org/522.png"
+    },
+    "score": "vs",
+    "time": "20:00"
+  },
+  {
+    "match_id": "559592",
+    "tournament": "Ligue 1",
+    "date": "2027-01-02",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Lorient",
+      "logo": "https://crests.football-data.org/525.png"
+    },
+    "team_b": {
+      "name": "Auxerre",
+      "logo": "https://crests.football-data.org/519.png"
+    },
+    "score": "vs",
+    "time": "20:00"
+  },
+  {
+    "match_id": "559589",
+    "tournament": "Ligue 1",
+    "date": "2027-01-02",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Toulouse",
+      "logo": "https://crests.football-data.org/511.png"
+    },
+    "team_b": {
+      "name": "Angers SCO",
+      "logo": "https://crests.football-data.org/532.png"
+    },
+    "score": "vs",
+    "time": "20:00"
+  },
+  {
+    "match_id": "564805",
+    "tournament": "Primera Division",
+    "date": "2027-01-02",
+    "status": "TIMED",
+    "team_a": {
+      "name": "Espanyol",
+      "logo": "https://crests.football-data.org/80.png"
+    },
+    "team_b": {
+      "name": "Barça",
+      "logo": "https://crests.football-data.org/81.png"
     },
     "score": "vs",
     "time": "20:00"
